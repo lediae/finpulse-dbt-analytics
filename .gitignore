@@ -1,0 +1,9 @@
+# Windows & Python credentials protection (CRITICAL: Never push keys to GitHub!)
+*.json
+.env
+__pycache__/
+venv/
+.venv/
+target/
+dbt_packages/
+logs/
